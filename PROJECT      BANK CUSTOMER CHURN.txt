@@ -1,0 +1,16 @@
+    PROJECT   :   BANK CUSTOMER CHURN
+
+
+		1. Identify Total Customers
+		2. Give Insights about Demography : Geography, Gender, Age
+		3. Give Insights about respective Credit score, Age Info, Tenure
+		4. DISPLAY % churn (1 = yes, 0 = no)
+			% chur = count of churn / total customers
+
+		ACCOUNT INFO
+
+			1. % OF CUSTOMERS USING NO. OF PRODUCT
+			2.  % OF CUSTOMERS USING CARDS
+			3. AVERAGE TENURE
+			4. % ACTIVE / IACTIVE , MEMBERS
+			5. DISPLAY NAME OF TOP CUSTOMERS FOR GIVEN GROUP WITH ID, 			NAME, AGE, TENURE, CREDIT SCORE, SALARY
